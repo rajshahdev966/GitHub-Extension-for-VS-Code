@@ -1,0 +1,362 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+
+}
+nav{
+    height: 6%;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400px;
+    font-size: 13px;
+    line-height: 20px;
+    justify-content: space-between;
+
+
+}
+.left{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: 8%;
+    
+
+
+}
+.right{
+     display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-right: 8%;
+
+}
+#logonav{
+    width: 18%;
+    margin-right: 2%;
+}
+.navicon{
+    font-size: 15px;
+}
+.usericon{
+    height: 35px;
+    width: 35px;
+    border-radius: 50px;
+    background-image: url("https://plus.unsplash.com/premium_photo-1739786996022-5ed5b56834e2?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-position: center;
+    background-size: cover;
+}
+section{
+    width: 100%;
+    height: 54.5%;
+}
+.caraousel{
+    height: 100%;
+    width: 100%;
+    background-image: url("https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Highlight-Surface-Laptop-AI-7Ed-Sapphire-MC001-3000x1682:VP5-1920x600");
+    display: flex;
+    padding-top: 5%;
+    padding-left: 10%;
+}
+.contenth2{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 37px;
+   font-weight: 600;
+   line-height: 44px;
+   margin-bottom: 2%;
+}
+.contentp{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   width: 90%;
+   margin-bottom: 3%;
+}
+.contentbut{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 16px;
+   font-weight: 600;
+   line-height: 16px;
+   height: 8%;
+   width: 20%;
+   background-color: #005CA5;
+   color: white;
+   border: none;
+    
+}
+.container3{
+    height: 10%;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    margin-top: 15px;
+}
+.container3 img{
+    width: 40px;
+}
+.iconbox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: rgb(0, 103, 184);
+    text-decoration: underline;
+}
+.carddisplay1{
+    height: 55%;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+
+}
+.cards{
+    border: 5px solid black;
+    height: 93%;
+    width: 20.90%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.12);
+}
+.cards img{
+    margin-bottom: 10px;
+}
+.cards h2{
+    margin-bottom: 27px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 35px;
+
+}
+.cards p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.cardtext{
+    padding-left: 25px;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.cards button{
+    width: fit-content;
+    padding: 10px;
+    color: white;
+    background-color: #005CA5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    position: absolute;
+    top: 187px;
+
+}
+.ad2{
+    width: 100%;
+    height: 54.5%;
+    margin-top: 95px;
+    margin-left: 152px;
+}
+.ad2bg{
+    height: 100%;
+    width: 83%;
+    background-image: url("https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Highlight-Hero-Windows11-GlobalLaunch:VP5-1596x600");
+    background-position: center;
+    display: flex;
+    padding-top: 5%;
+    padding-left: 10%;
+}
+.ad2content{
+    margin-top: 100px;
+}
+.ad2contenth2{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 37px;
+   font-weight: 600;
+   line-height: 44px;
+   margin-bottom: 30px;
+   color: white;
+}
+.ad2contentp{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 16px;
+   font-weight: 400;
+   line-height: 24px;
+   width: 90%;
+   margin-bottom: 30px;
+   color: white;
+}
+.ad2contentbut{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 16px;
+   font-weight: 600;
+   line-height: 16px;
+   height: 40px;
+   width: 190px;
+   background-color: #005CA5;
+   color: white;
+   border: none;
+}
+#forbuisness{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 44px;
+    margin-top: 100px;
+    margin-left: 150px;
+    margin-bottom: 25px;
+
+}
+.carddisplay2{
+    height: 530px;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+
+}
+.cards2{
+    border: 5px solid black;
+    height: 530px;
+    width: 20.90%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.12);
+}
+.cards2 img{
+    margin-bottom: 10px;
+}
+.cards2 h2{
+    margin-bottom: 27px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 35px;
+
+}
+.cards2 p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.cardtext2{
+    padding-left: 25px;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.cards2 button{
+    width: fit-content;
+    padding: 10px;
+    color: white;
+    background-color: #005CA5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    position: absolute;
+    top: 237px;
+}
+.planet-section {
+  width: 100%;
+  min-height: 520px;
+
+  position: relative;
+
+  background-image: url("https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-AI-Sustainability-Less-Plastic:VP5-1920x600");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  padding: 8%;
+
+  overflow: hidden;
+  margin: 95px 150px 160px 0px;
+}
+.planet-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 500px;
+
+  color: white;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.planet-content h2 {
+  font-size: 3rem;
+  font-weight: 600;
+
+  margin-bottom: 22px;
+
+  line-height: 1.2;
+}
+
+.planet-content p {
+  font-size: 1rem;
+  line-height: 1.7;
+
+  margin-bottom: 30px;
+}
+
+/* Button */
+
+.planet-content button {
+  padding: 12px 26px;
+
+  border: none;
+
+  background-color: #0067b8;
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.planet-content button:hover {
+  background-color: #00539a;
+}
